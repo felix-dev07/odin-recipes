@@ -15,3 +15,15 @@ img {
     height: 250px;
     width: auto;
 }
+
+.omelette h1, .omelette h2, .omelette h3, .omelette h4, .omelette strong {
+    color: #aeb104;
+}
+
+.lasagna h1, .lasagna h2, .lasagna h3, .lasagna h4, .lasagna strong {
+    color: #b84a39;
+}
+
+.noodles h1, .noodles h2, .noodles h3, .noodles h4, .noodles strong {
+    color: #3942b8;
+}
